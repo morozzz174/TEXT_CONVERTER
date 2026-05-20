@@ -1,0 +1,31 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+*.iml
+
+# Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/app/src/main/res/mipmap-*/ic_launcher.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+flutter_*.log
+
+# Secrets
+*.jks
+*.keystore
+key.properties

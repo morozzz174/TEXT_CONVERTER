@@ -1,0 +1,37 @@
+name: text_converter_pro
+description: Text Converter Pro - Premium utility app with subscription monetization
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & State Management
+  provider: ^6.1.2
+  
+  # In-app purchases & Subscriptions
+  in_app_purchase: ^3.2.0
+  
+  # Networking & API
+  http: ^1.1.0
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  
+  # Utils
+  intl: ^0.19.0
+  crypto: ^3.0.3
+  uuid: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
